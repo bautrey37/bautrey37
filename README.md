@@ -23,3 +23,14 @@ A small mini-ITX NAS running TrueNAS SCALE with a ZFS pool. It hosts our photos,
 The big project is moving off cloud storage like Dropbox and Google Drive onto it.
 
 ![TrueNAS](https://img.shields.io/badge/TrueNAS%20SCALE-0095D5?style=flat&logo=truenas&logoColor=white) ![ZFS](https://img.shields.io/badge/ZFS-2A6DB0?style=flat) ![Plex](https://img.shields.io/badge/Plex-EBAF00?style=flat&logo=plex&logoColor=black) ![Immich](https://img.shields.io/badge/Immich-4250AF?style=flat&logo=immich&logoColor=white) ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat&logo=homeassistant&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white) [![openGym](https://img.shields.io/badge/openGym-0C0E12?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4gPGcgZmlsbD0iI2EzZTYzNSI+IDxyZWN0IHg9IjgwIiB5PSIyNDIiIHdpZHRoPSIzNTIiIGhlaWdodD0iMjgiLz4gPHJlY3QgeD0iODAiIHk9IjE5OSIgd2lkdGg9IjM2IiBoZWlnaHQ9IjExNCIvPiA8cmVjdCB4PSIxMzEiIHk9IjE2OSIgd2lkdGg9IjQ3IiBoZWlnaHQ9IjE3NCIvPiA8cmVjdCB4PSIzMzQiIHk9IjE2OSIgd2lkdGg9IjQ3IiBoZWlnaHQ9IjE3NCIvPiA8cmVjdCB4PSIzOTYiIHk9IjE5OSIgd2lkdGg9IjM2IiBoZWlnaHQ9IjExNCIvPiA8L2c+IDwvc3ZnPg==)](https://github.com/DuarteSantos8/openGym) ![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=flat&logo=pihole&logoColor=white) ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat&logo=tailscale&logoColor=white)
+
+<details>
+<summary>🌱 Open source contributions</summary>
+
+- **[req_llm](https://github.com/agentjido/req_llm/pull/1319)** (Elixir) — send Anthropic structured output as `output_config.format` · 2026
+- **[testcontainers-elixir](https://github.com/testcontainers/testcontainers-elixir/pull/161)** (Elixir) — replace `elixir-uuid` with `uniq` · 2025
+- **[rubocop](https://github.com/rubocop/rubocop/issues/12210)** (Ruby) — reported unsafe `Style/RedundantFilterChain` autocorrect, fixed in [#12211](https://github.com/rubocop/rubocop/pull/12211) · 2023
+- **[opentelemetry-ruby-contrib](https://github.com/open-telemetry/opentelemetry-ruby-contrib/pull/57)** (Ruby) — `job_options` support in the Que instrumentation · 2022
+- **[dry-validation](https://github.com/dry-rb/dry-validation/pull/709)** (Ruby) — fix `rule.each` on optional `nil` values ([issue](https://github.com/dry-rb/dry-validation/issues/708)), plus [hints docs](https://github.com/dry-rb/dry-validation/pull/710) · 2022
+
+</details>
