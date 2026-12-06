@@ -22,6 +22,8 @@ A small mini-ITX NAS running TrueNAS SCALE with a ZFS pool. It hosts our photos,
 
 The big project is moving off cloud storage like Dropbox and Google Drive onto it.
 
+Hardware, architecture and configs: [bautrey37/homelab](https://github.com/bautrey37/homelab)
+
 ![TrueNAS](https://img.shields.io/badge/TrueNAS%20SCALE-0095D5?style=flat&logo=truenas&logoColor=white) ![ZFS](https://img.shields.io/badge/ZFS-2A6DB0?style=flat) ![Plex](https://img.shields.io/badge/Plex-EBAF00?style=flat&logo=plex&logoColor=black) ![Immich](https://img.shields.io/badge/Immich-4250AF?style=flat&logo=immich&logoColor=white) ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat&logo=homeassistant&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white) [![openGym](https://img.shields.io/badge/openGym-0C0E12?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjEwMjQiIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4gPGcgZmlsbD0iI2EzZTYzNSI+IDxyZWN0IHg9IjgwIiB5PSIyNDIiIHdpZHRoPSIzNTIiIGhlaWdodD0iMjgiLz4gPHJlY3QgeD0iODAiIHk9IjE5OSIgd2lkdGg9IjM2IiBoZWlnaHQ9IjExNCIvPiA8cmVjdCB4PSIxMzEiIHk9IjE2OSIgd2lkdGg9IjQ3IiBoZWlnaHQ9IjE3NCIvPiA8cmVjdCB4PSIzMzQiIHk9IjE2OSIgd2lkdGg9IjQ3IiBoZWlnaHQ9IjE3NCIvPiA8cmVjdCB4PSIzOTYiIHk9IjE5OSIgd2lkdGg9IjM2IiBoZWlnaHQ9IjExNCIvPiA8L2c+IDwvc3ZnPg==)](https://github.com/DuarteSantos8/openGym) ![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=flat&logo=pihole&logoColor=white) ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat&logo=tailscale&logoColor=white)
 
 <details>
