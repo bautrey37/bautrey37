@@ -16,6 +16,12 @@ I came to Estonia for a Master's in Software Engineering at the University of Ta
 | **Infra** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat&logo=datadog&logoColor=white) |
 | **AI** | ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white) |
 
+### 🍳 openChef
+
+**[openChef](https://github.com/bautrey37/openChef)** is my self-hosted kitchen app that cooks from what you already have. Keep your pantry as plain text, get recipes built from it, and cook with the recipe pinned on your phone. It runs on my home server, reachable only over Tailscale.
+
+![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=flat&logo=elixir&logoColor=white) ![Phoenix](https://img.shields.io/badge/Phoenix-FD4F00?style=flat&logo=phoenixframework&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat&logo=capacitor&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat&logo=claude&logoColor=white)
+
 ### 🏠 Home server
 
 A small mini-ITX NAS running TrueNAS SCALE with a ZFS pool. It hosts our photos, media and home automation.
