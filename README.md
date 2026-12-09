@@ -18,7 +18,7 @@ I came to Estonia for a Master's in Software Engineering at the University of Ta
 
 ### 🍳 openChef
 
-**[openChef](https://github.com/bautrey37/openChef)** is my self-hosted kitchen app that cooks from what you already have. Keep your pantry as plain text, get recipes built from it, and cook with the recipe pinned on your phone. It runs on my home server, reachable only over Tailscale.
+**[openChef](https://github.com/bautrey37/openChef)** is my self-hosted kitchen app that cooks from what you already have. Keep track of your pantry, get recipes built from it, and cook with the recipe pinned on your phone. It runs on my home server, reachable only over Tailscale.
 
 ![Elixir](https://img.shields.io/badge/Elixir-4B275F?style=flat&logo=elixir&logoColor=white) ![Phoenix](https://img.shields.io/badge/Phoenix-FD4F00?style=flat&logo=phoenixframework&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat&logo=capacitor&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat&logo=claude&logoColor=white)
 
